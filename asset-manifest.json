@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/JokeGenerator_customhook/static/css/main.26bfc0b3.css",
+    "main.js": "/JokeGenerator_customhook/static/js/main.5199ac68.js",
+    "index.html": "/JokeGenerator_customhook/index.html",
+    "main.26bfc0b3.css.map": "/JokeGenerator_customhook/static/css/main.26bfc0b3.css.map",
+    "main.5199ac68.js.map": "/JokeGenerator_customhook/static/js/main.5199ac68.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26bfc0b3.css",
+    "static/js/main.5199ac68.js"
+  ]
+}
